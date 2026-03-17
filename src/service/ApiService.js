@@ -44,10 +44,15 @@ export const AuditService = {
 };
 
 export const UserService = {
-  list: (params = {}) => axiosInstance.get("api/users/", { params }),
-  create: (data) => axiosInstance.post("api/users/", data),
-  update: (id, data) => axiosInstance.patch(`api/users/${id}/`, data),
-  delete: (id) => axiosInstance.delete(`api/users/${id}/`),
+  list: (params = {}) => axiosInstance.get("api/auth/users/", { params }),
+
+  create: (data) => axiosInstance.post("api/auth/users/", data),
+
+  update: (id, data) => axiosInstance.patch(`api/auth/users/${id}/`, data),
+
+  delete: (id) => axiosInstance.delete(`api/auth/users/${id}/`),
+
   profile: () => axiosInstance.get("api/auth/profile/"),
+
   updateProfile: (data) => axiosInstance.patch("api/auth/profile/", data),
 };

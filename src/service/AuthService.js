@@ -9,5 +9,5 @@ export function logoutApi() {
 }
 
 export function whoami() {
-  return axiosInstance.get("api/auth/me/");
+  return axiosInstance.get("api/auth/profile/");
 }
